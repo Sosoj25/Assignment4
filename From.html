@@ -1,0 +1,45 @@
+<html lang="en">
+<link rel="stylesheet" href="style2.css">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment3</title>
+</head>
+
+<form action="/form" method="post">
+    <div class="circle-image">
+        <img src="1000007660.jpg" alt="Profile">
+    </div>
+
+    <div class="form-row">
+
+        <label for="fullname">ชื่อ-นามสกุล : </label>
+        <input type="text" id="fullname" name="user_name" required>
+    </div>
+    <div class="form-row">
+        <label for="useremail">อีเมล</label>
+        <input type="email" id="useremail" name="usere_mail" required>
+    </div>
+    <div class="form-row">
+
+        <label for="topic">หัวหัวข้อติดต่อ</label>
+        <select name="user_topic" id="topic">
+            <option value="genral">สอบถามปัญหา</option>
+            <option value="support">แจ้งปัญหา</option>
+        </select>
+    </div>
+    <div class="form-row">
+        <label for="massage">ข้อความ</label>
+        <textarea name="user_massage" id="massage"></textarea>
+    </div>
+    <div class="checkbox-row">
+        <input type="checkbox" id="subscrlbe" name="subscrlbe" value="yes">
+        <label for="subscrlbe">รับข่าวสารจากเรา</label>
+    </div>
+    <div class="button-row">
+        <button type="submit">ส่งข้อความ</button>
+    </div>
+</form>
+
+</html>
